@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة classifai_sdk للغة APL
 
 مكتبة classifai للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `classifai`.
